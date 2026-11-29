@@ -112,6 +112,17 @@ rmdir /s /q "%APPDATA%\Adobe\CEP\extensions\PremiereTimeTracker"
 - macOS & Windows
 
 ---
+## Licence
+
+Copyright © 2026 CyrilPlugin. All rights reserved.
+
+This plugin is proprietary software. Authorised users may use it for personal
+and commercial projects, including paid client work. Sharing, redistributing,
+reselling or publishing renamed or modified copies requires prior written
+permission, subject to mandatory legal rights. These restrictions do not apply
+to your own creative output. Third-party components keep their own licences.
+See [LICENSE.txt](LICENSE.txt) for the full terms in English and French.
+
 ## 📜 Changelog
 
 ### 1.3.3 — October 21, 2026
